@@ -7,7 +7,7 @@ import { z } from "zod";
 
 const server = new McpServer({
   name: "my-first-mcp",
-  version: "1.3.0",
+  version: "1.3.1",
 });
 
 // ---------- Tool 1: add_numbers (unchanged) ----------

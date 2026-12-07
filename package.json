@@ -1,7 +1,7 @@
 {
   "name": "@rajan21045/my-first-mcp",
-  "version": "1.3.0",
-  "description": "My first MCP server",
+  "version": "1.3.1",
+  "description": "MCP server with arithmetic, weather, forecast, and air-quality tools",
   "main": "build/index.js",
   "type": "module",
   "bin": {

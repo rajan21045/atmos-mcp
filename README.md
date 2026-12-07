@@ -1,6 +1,6 @@
 # my-first-mcp
 
-A simple MCP server with one tool, `add_numbers`, that adds two numbers.
+An MCP server with arithmetic, current weather, daily forecasts, and air-quality tools.
 
 ## Usage
 
