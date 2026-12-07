@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "atmos": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@rajan21045/atmos-mcp"]
+    }
+  }
+}
