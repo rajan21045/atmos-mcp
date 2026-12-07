@@ -11,7 +11,7 @@ Add this to your MCP client config (for example Claude Desktop):
   "mcpServers": {
     "atmos": {
       "command": "npx",
-      "args": ["-y", "@rajan21045/atmos-mcp"]
+      "args": ["-y", "@rajan21045/my-first-mcp"]
     }
   }
 }
