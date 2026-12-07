@@ -1,4 +1,4 @@
-# my-first-mcp
+# atmos-mcp
 
 An MCP server with arithmetic, current weather, daily forecasts, and air-quality tools.
 
@@ -9,9 +9,9 @@ Add this to your MCP client config (for example Claude Desktop):
 ```json
 {
   "mcpServers": {
-    "my-first": {
+    "atmos": {
       "command": "npx",
-      "args": ["-y", "@rajan21045/my-first-mcp"]
+      "args": ["-y", "@rajan21045/atmos-mcp"]
     }
   }
 }

@@ -6,7 +6,7 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { z } from "zod";
 
 const server = new McpServer({
-  name: "my-first-mcp",
+  name: "atmos-mcp",
   version: "1.3.1",
 });
 
@@ -250,4 +250,4 @@ const transport = new StdioServerTransport();
 await server.connect(transport);
 
 // Never use console.log here. Use console.error for logs.
-console.error("my-first-mcp running on stdio");
+console.error("atmos-mcp running on stdio");
